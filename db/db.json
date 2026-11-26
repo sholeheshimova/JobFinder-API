@@ -1,0 +1,2079 @@
+{
+  "jobs": [
+    {
+      "id": "1",
+      "title": "Junior Frontend Developer",
+      "companyId": 1,
+      "categoryId": 1,
+      "location": "Baku",
+      "jobType": "Full-time",
+      "workMode": "Hybrid",
+      "experience": "Junior",
+      "salary": {
+        "min": 500,
+        "max": 800,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "description": "This is a fictional demo vacancy created for testing the JobFinder API.",
+      "requirements": [
+        "Basic understanding of web technologies",
+        "Ability to work with a team"
+      ],
+      "benefits": [
+        "Mentorship in a demo learning environment",
+        "Flexible working arrangement"
+      ],
+      "postedAt": "2026-11-02",
+      "deadline": "2026-12-02",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "2",
+      "title": "React Developer Intern",
+      "companyId": 2,
+      "categoryId": 1,
+      "location": "Remote",
+      "jobType": "Internship",
+      "workMode": "Remote",
+      "experience": "Intern",
+      "salary": {
+        "min": 0,
+        "max": 300,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        3,
+        4,
+        5
+      ],
+      "description": "The role is part of the JobFinder API sample dataset and does not represent a real opening.",
+      "requirements": [
+        "Basic understanding of web technologies",
+        "Ability to work with a team"
+      ],
+      "benefits": [
+        "Mentorship in a demo learning environment",
+        "Flexible working arrangement"
+      ],
+      "postedAt": "2026-11-03",
+      "deadline": "2026-12-03",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "3",
+      "title": "Frontend Developer",
+      "companyId": 3,
+      "categoryId": 1,
+      "location": "Baku",
+      "jobType": "Full-time",
+      "workMode": "On-site",
+      "experience": "Middle",
+      "salary": {
+        "min": 1200,
+        "max": 1800,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        3,
+        4,
+        5
+      ],
+      "description": "A fictional frontend developer vacancy for the JobFinder API demo dataset.",
+      "requirements": [
+        "Experience with JavaScript",
+        "Knowledge of React"
+      ],
+      "benefits": [
+        "Learning opportunities",
+        "Team collaboration"
+      ],
+      "postedAt": "2026-11-04",
+      "deadline": "2026-12-04",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "4",
+      "title": "Junior Vue.js Developer",
+      "companyId": 4,
+      "categoryId": 1,
+      "location": "Ganja",
+      "jobType": "Full-time",
+      "workMode": "Remote",
+      "experience": "Junior",
+      "salary": {
+        "min": 600,
+        "max": 900,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "description": "A fictional Vue.js vacancy created for API testing.",
+      "requirements": [
+        "Basic JavaScript knowledge",
+        "Understanding of HTML and CSS"
+      ],
+      "benefits": [
+        "Mentorship",
+        "Flexible working hours"
+      ],
+      "postedAt": "2026-11-05",
+      "deadline": "2026-12-05",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "5",
+      "title": "UI Developer Intern",
+      "companyId": 5,
+      "categoryId": 1,
+      "location": "Remote",
+      "jobType": "Internship",
+      "workMode": "Remote",
+      "experience": "Intern",
+      "salary": {
+        "min": 0,
+        "max": 250,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        1,
+        2,
+        3
+      ],
+      "description": "A fictional internship opportunity for frontend beginners.",
+      "requirements": [
+        "Basic HTML knowledge",
+        "Basic CSS knowledge"
+      ],
+      "benefits": [
+        "Mentorship",
+        "Learning opportunities"
+      ],
+      "postedAt": "2026-11-06",
+      "deadline": "2026-12-06",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "6",
+      "title": "Senior Frontend Engineer",
+      "companyId": 9,
+      "categoryId": 1,
+      "location": "Baku",
+      "jobType": "Full-time",
+      "workMode": "Hybrid",
+      "experience": "Senior",
+      "salary": {
+        "min": 2500,
+        "max": 3500,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        3,
+        4,
+        5,
+        12
+      ],
+      "description": "A fictional senior frontend position for demonstrating the API.",
+      "requirements": [
+        "Advanced JavaScript knowledge",
+        "Experience with React"
+      ],
+      "benefits": [
+        "Flexible working hours",
+        "Professional development"
+      ],
+      "postedAt": "2026-11-07",
+      "deadline": "2026-12-07",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "7",
+      "title": "JavaScript Developer",
+      "companyId": 11,
+      "categoryId": 1,
+      "location": "Baku",
+      "jobType": "Contract",
+      "workMode": "Remote",
+      "experience": "Middle",
+      "salary": {
+        "min": 1000,
+        "max": 1600,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        3,
+        4,
+        5
+      ],
+      "description": "A fictional JavaScript developer contract role.",
+      "requirements": [
+        "Good JavaScript knowledge",
+        "Problem-solving skills"
+      ],
+      "benefits": [
+        "Remote work",
+        "Flexible schedule"
+      ],
+      "postedAt": "2026-11-08",
+      "deadline": "2026-12-08",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "8",
+      "title": "Frontend QA Automation Trainee",
+      "companyId": 12,
+      "categoryId": 1,
+      "location": "Sumqayit",
+      "jobType": "Internship",
+      "workMode": "On-site",
+      "experience": "Intern",
+      "salary": {
+        "min": 0,
+        "max": 300,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        3,
+        4,
+        19
+      ],
+      "description": "A fictional trainee role for testing frontend applications.",
+      "requirements": [
+        "Basic JavaScript knowledge",
+        "Interest in software testing"
+      ],
+      "benefits": [
+        "Mentorship",
+        "Practical learning"
+      ],
+      "postedAt": "2026-11-09",
+      "deadline": "2026-12-09",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "9",
+      "title": "Backend Node.js Developer",
+      "companyId": 1,
+      "categoryId": 2,
+      "location": "Baku",
+      "jobType": "Full-time",
+      "workMode": "Hybrid",
+      "experience": "Junior",
+      "salary": {
+        "min": 700,
+        "max": 1100,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        7,
+        8,
+        11
+      ],
+      "description": "A fictional Node.js backend vacancy for the demo API.",
+      "requirements": [
+        "Basic Node.js knowledge",
+        "Understanding of REST APIs"
+      ],
+      "benefits": [
+        "Mentorship",
+        "Team collaboration"
+      ],
+      "postedAt": "2026-11-10",
+      "deadline": "2026-12-10",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "10",
+      "title": "Python Developer Intern",
+      "companyId": 6,
+      "categoryId": 2,
+      "location": "Remote",
+      "jobType": "Internship",
+      "workMode": "Remote",
+      "experience": "Intern",
+      "salary": {
+        "min": 0,
+        "max": 350,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        9,
+        11
+      ],
+      "description": "A fictional Python internship vacancy for API demonstration.",
+      "requirements": [
+        "Basic Python knowledge",
+        "Basic SQL knowledge"
+      ],
+      "benefits": [
+        "Mentorship",
+        "Learning opportunities"
+      ],
+      "postedAt": "2026-11-11",
+      "deadline": "2026-12-11",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "11",
+      "title": "Java Backend Developer",
+      "companyId": 10,
+      "categoryId": 2,
+      "location": "Baku",
+      "jobType": "Full-time",
+      "workMode": "On-site",
+      "experience": "Middle",
+      "salary": {
+        "min": 1400,
+        "max": 2100,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        10,
+        11
+      ],
+      "description": "A fictional Java backend vacancy for the JobFinder API demo dataset.",
+      "requirements": [
+        "Knowledge of Java",
+        "Understanding of SQL databases"
+      ],
+      "benefits": [
+        "Professional development",
+        "Team collaboration"
+      ],
+      "postedAt": "2026-11-12",
+      "deadline": "2026-12-12",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "12",
+      "title": "Junior Backend Developer",
+      "companyId": 2,
+      "categoryId": 2,
+      "location": "Baku",
+      "jobType": "Full-time",
+      "workMode": "Remote",
+      "experience": "Junior",
+      "salary": {
+        "min": 650,
+        "max": 1000,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        7,
+        8,
+        11
+      ],
+      "description": "A fictional junior backend position for API testing.",
+      "requirements": [
+        "Basic Node.js knowledge",
+        "Understanding of databases"
+      ],
+      "benefits": [
+        "Mentorship",
+        "Remote work"
+      ],
+      "postedAt": "2026-11-13",
+      "deadline": "2026-12-13",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "13",
+      "title": "Python API Developer",
+      "companyId": 14,
+      "categoryId": 2,
+      "location": "Remote",
+      "jobType": "Contract",
+      "workMode": "Remote",
+      "experience": "Middle",
+      "salary": {
+        "min": 1300,
+        "max": 1900,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        9,
+        11
+      ],
+      "description": "A fictional Python API development contract.",
+      "requirements": [
+        "Python programming skills",
+        "REST API knowledge"
+      ],
+      "benefits": [
+        "Remote work",
+        "Flexible schedule"
+      ],
+      "postedAt": "2026-11-14",
+      "deadline": "2026-12-14",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "14",
+      "title": "Node.js Engineer",
+      "companyId": 15,
+      "categoryId": 2,
+      "location": "Baku",
+      "jobType": "Full-time",
+      "workMode": "Hybrid",
+      "experience": "Senior",
+      "salary": {
+        "min": 2300,
+        "max": 3200,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        7,
+        8,
+        13
+      ],
+      "description": "A fictional senior Node.js engineering position.",
+      "requirements": [
+        "Advanced Node.js knowledge",
+        "Database design experience"
+      ],
+      "benefits": [
+        "Professional development",
+        "Flexible working hours"
+      ],
+      "postedAt": "2026-11-15",
+      "deadline": "2026-12-15",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "15",
+      "title": "Database Developer",
+      "companyId": 13,
+      "categoryId": 2,
+      "location": "Baku",
+      "jobType": "Part-time",
+      "workMode": "Hybrid",
+      "experience": "Middle",
+      "salary": {
+        "min": 800,
+        "max": 1200,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        11,
+        13
+      ],
+      "description": "A fictional database developer vacancy.",
+      "requirements": [
+        "SQL knowledge",
+        "Understanding of database structures"
+      ],
+      "benefits": [
+        "Flexible schedule",
+        "Learning opportunities"
+      ],
+      "postedAt": "2026-11-16",
+      "deadline": "2026-12-16",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "16",
+      "title": "Junior Fullstack Developer",
+      "companyId": 4,
+      "categoryId": 3,
+      "location": "Baku",
+      "jobType": "Full-time",
+      "workMode": "Hybrid",
+      "experience": "Junior",
+      "salary": {
+        "min": 800,
+        "max": 1200,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        3,
+        4,
+        7,
+        12
+      ],
+      "description": "A fictional junior fullstack developer vacancy.",
+      "requirements": [
+        "Basic frontend knowledge",
+        "Basic backend knowledge"
+      ],
+      "benefits": [
+        "Mentorship",
+        "Team collaboration"
+      ],
+      "postedAt": "2026-11-17",
+      "deadline": "2026-12-17",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "17",
+      "title": "Fullstack Developer Intern",
+      "companyId": 8,
+      "categoryId": 3,
+      "location": "Remote",
+      "jobType": "Internship",
+      "workMode": "Remote",
+      "experience": "Intern",
+      "salary": {
+        "min": 0,
+        "max": 300,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        3,
+        4,
+        7
+      ],
+      "description": "A fictional fullstack internship for beginner developers.",
+      "requirements": [
+        "Basic JavaScript knowledge",
+        "Interest in web development"
+      ],
+      "benefits": [
+        "Mentorship",
+        "Practical learning"
+      ],
+      "postedAt": "2026-11-18",
+      "deadline": "2026-12-18",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "18",
+      "title": "Next.js Developer",
+      "companyId": 15,
+      "categoryId": 3,
+      "location": "Baku",
+      "jobType": "Full-time",
+      "workMode": "Remote",
+      "experience": "Middle",
+      "salary": {
+        "min": 1500,
+        "max": 2200,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        3,
+        4,
+        5,
+        12,
+        13
+      ],
+      "description": "A fictional Next.js developer vacancy for the demo API.",
+      "requirements": [
+        "Experience with React",
+        "Knowledge of Next.js"
+      ],
+      "benefits": [
+        "Remote work",
+        "Professional development"
+      ],
+      "postedAt": "2026-11-19",
+      "deadline": "2026-12-19",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "19",
+      "title": "MERN Stack Developer",
+      "companyId": 9,
+      "categoryId": 3,
+      "location": "Baku",
+      "jobType": "Full-time",
+      "workMode": "On-site",
+      "experience": "Middle",
+      "salary": {
+        "min": 1400,
+        "max": 2000,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        3,
+        4,
+        7,
+        8,
+        13
+      ],
+      "description": "A fictional MERN stack developer position.",
+      "requirements": [
+        "React knowledge",
+        "Node.js and MongoDB knowledge"
+      ],
+      "benefits": [
+        "Team collaboration",
+        "Learning opportunities"
+      ],
+      "postedAt": "2026-11-20",
+      "deadline": "2026-12-20",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "20",
+      "title": "Senior Fullstack Engineer",
+      "companyId": 11,
+      "categoryId": 3,
+      "location": "Baku",
+      "jobType": "Full-time",
+      "workMode": "Hybrid",
+      "experience": "Senior",
+      "salary": {
+        "min": 2800,
+        "max": 4000,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        3,
+        4,
+        5,
+        7,
+        12,
+        13
+      ],
+      "description": "A fictional senior fullstack engineering position.",
+      "requirements": [
+        "Advanced frontend knowledge",
+        "Backend architecture experience"
+      ],
+      "benefits": [
+        "Professional development",
+        "Flexible working hours"
+      ],
+      "postedAt": "2026-11-01",
+      "deadline": "2026-12-01",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "21",
+      "title": "UI/UX Design Intern",
+      "companyId": 3,
+      "categoryId": 4,
+      "location": "Baku",
+      "jobType": "Internship",
+      "workMode": "Hybrid",
+      "experience": "Intern",
+      "salary": {
+        "min": 0,
+        "max": 250,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        14,
+        16
+      ],
+      "description": "A fictional UI/UX design internship for the JobFinder API demo.",
+      "requirements": [
+        "Basic design knowledge",
+        "Interest in user experience"
+      ],
+      "benefits": [
+        "Mentorship",
+        "Practical learning"
+      ],
+      "postedAt": "2026-11-02",
+      "deadline": "2026-12-02",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "22",
+      "title": "Junior UI/UX Designer",
+      "companyId": 5,
+      "categoryId": 4,
+      "location": "Remote",
+      "jobType": "Full-time",
+      "workMode": "Remote",
+      "experience": "Junior",
+      "salary": {
+        "min": 600,
+        "max": 950,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        14,
+        15,
+        16
+      ],
+      "description": "A fictional junior UI/UX designer vacancy.",
+      "requirements": [
+        "Basic Figma knowledge",
+        "Understanding of design principles"
+      ],
+      "benefits": [
+        "Remote work",
+        "Learning opportunities"
+      ],
+      "postedAt": "2026-11-03",
+      "deadline": "2026-12-03",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "23",
+      "title": "Product Designer",
+      "companyId": 13,
+      "categoryId": 4,
+      "location": "Baku",
+      "jobType": "Full-time",
+      "workMode": "Hybrid",
+      "experience": "Middle",
+      "salary": {
+        "min": 1300,
+        "max": 1900,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        14,
+        15,
+        16
+      ],
+      "description": "A fictional product designer role for API demonstration.",
+      "requirements": [
+        "Experience with Figma",
+        "Understanding of user-centered design"
+      ],
+      "benefits": [
+        "Team collaboration",
+        "Professional development"
+      ],
+      "postedAt": "2026-11-04",
+      "deadline": "2026-12-04",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "24",
+      "title": "UX Research Assistant",
+      "companyId": 6,
+      "categoryId": 4,
+      "location": "Baku",
+      "jobType": "Part-time",
+      "workMode": "On-site",
+      "experience": "Junior",
+      "salary": {
+        "min": 400,
+        "max": 700,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        14,
+        16
+      ],
+      "description": "A fictional UX research assistant vacancy.",
+      "requirements": [
+        "Interest in user research",
+        "Good communication skills"
+      ],
+      "benefits": [
+        "Practical experience",
+        "Flexible schedule"
+      ],
+      "postedAt": "2026-11-05",
+      "deadline": "2026-12-05",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "25",
+      "title": "Senior UI/UX Designer",
+      "companyId": 8,
+      "categoryId": 4,
+      "location": "Baku",
+      "jobType": "Full-time",
+      "workMode": "Remote",
+      "experience": "Senior",
+      "salary": {
+        "min": 2000,
+        "max": 2800,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        14,
+        15,
+        16
+      ],
+      "description": "A fictional senior UI/UX designer position.",
+      "requirements": [
+        "Advanced design skills",
+        "Experience with design systems"
+      ],
+      "benefits": [
+        "Remote work",
+        "Professional development"
+      ],
+      "postedAt": "2026-11-06",
+      "deadline": "2026-12-06",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "26",
+      "title": "Manual QA Tester Intern",
+      "companyId": 12,
+      "categoryId": 5,
+      "location": "Baku",
+      "jobType": "Internship",
+      "workMode": "On-site",
+      "experience": "Intern",
+      "salary": {
+        "min": 0,
+        "max": 250,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        17
+      ],
+      "description": "A fictional manual QA testing internship.",
+      "requirements": [
+        "Understanding of testing basics",
+        "Attention to detail"
+      ],
+      "benefits": [
+        "Mentorship",
+        "Practical learning"
+      ],
+      "postedAt": "2026-11-07",
+      "deadline": "2026-12-07",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "27",
+      "title": "Junior QA Engineer",
+      "companyId": 2,
+      "categoryId": 5,
+      "location": "Baku",
+      "jobType": "Full-time",
+      "workMode": "Hybrid",
+      "experience": "Junior",
+      "salary": {
+        "min": 600,
+        "max": 900,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        17,
+        19
+      ],
+      "description": "A fictional junior QA engineer vacancy.",
+      "requirements": [
+        "Basic software testing knowledge",
+        "Understanding of bug reports"
+      ],
+      "benefits": [
+        "Mentorship",
+        "Team collaboration"
+      ],
+      "postedAt": "2026-11-08",
+      "deadline": "2026-12-08",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "28",
+      "title": "Automation QA Engineer",
+      "companyId": 10,
+      "categoryId": 5,
+      "location": "Remote",
+      "jobType": "Full-time",
+      "workMode": "Remote",
+      "experience": "Middle",
+      "salary": {
+        "min": 1400,
+        "max": 2000,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        18,
+        19
+      ],
+      "description": "A fictional automation QA engineer position.",
+      "requirements": [
+        "Knowledge of Selenium or Cypress",
+        "Programming fundamentals"
+      ],
+      "benefits": [
+        "Remote work",
+        "Professional development"
+      ],
+      "postedAt": "2026-11-09",
+      "deadline": "2026-12-09",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "29",
+      "title": "Software Tester",
+      "companyId": 4,
+      "categoryId": 5,
+      "location": "Ganja",
+      "jobType": "Full-time",
+      "workMode": "On-site",
+      "experience": "Junior",
+      "salary": {
+        "min": 650,
+        "max": 950,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        17
+      ],
+      "description": "A fictional software tester vacancy for API testing.",
+      "requirements": [
+        "Knowledge of manual testing",
+        "Analytical thinking"
+      ],
+      "benefits": [
+        "Learning opportunities",
+        "Team collaboration"
+      ],
+      "postedAt": "2026-11-10",
+      "deadline": "2026-12-10",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "30",
+      "title": "Senior QA Automation Engineer",
+      "companyId": 14,
+      "categoryId": 5,
+      "location": "Baku",
+      "jobType": "Full-time",
+      "workMode": "Hybrid",
+      "experience": "Senior",
+      "salary": {
+        "min": 2200,
+        "max": 3000,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        18,
+        19
+      ],
+      "description": "A fictional senior QA automation position.",
+      "requirements": [
+        "Advanced automation testing knowledge",
+        "Experience with testing frameworks"
+      ],
+      "benefits": [
+        "Professional development",
+        "Flexible working hours"
+      ],
+      "postedAt": "2026-11-11",
+      "deadline": "2026-12-11",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "31",
+      "title": "Data Analyst Intern",
+      "companyId": 6,
+      "categoryId": 6,
+      "location": "Remote",
+      "jobType": "Internship",
+      "workMode": "Remote",
+      "experience": "Intern",
+      "salary": {
+        "min": 0,
+        "max": 300,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        20,
+        22
+      ],
+      "description": "A fictional data analyst internship for the JobFinder API demo.",
+      "requirements": [
+        "Basic Excel knowledge",
+        "Interest in data analysis"
+      ],
+      "benefits": [
+        "Mentorship",
+        "Practical learning"
+      ],
+      "postedAt": "2026-11-12",
+      "deadline": "2026-12-12",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "32",
+      "title": "Junior Data Analyst",
+      "companyId": 13,
+      "categoryId": 6,
+      "location": "Baku",
+      "jobType": "Full-time",
+      "workMode": "Hybrid",
+      "experience": "Junior",
+      "salary": {
+        "min": 700,
+        "max": 1100,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        20,
+        21,
+        22
+      ],
+      "description": "A fictional junior data analyst vacancy.",
+      "requirements": [
+        "Excel knowledge",
+        "Basic data visualization skills"
+      ],
+      "benefits": [
+        "Professional development",
+        "Team collaboration"
+      ],
+      "postedAt": "2026-11-13",
+      "deadline": "2026-12-13",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "33",
+      "title": "Power BI Analyst",
+      "companyId": 11,
+      "categoryId": 6,
+      "location": "Baku",
+      "jobType": "Contract",
+      "workMode": "Hybrid",
+      "experience": "Middle",
+      "salary": {
+        "min": 1200,
+        "max": 1800,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        20,
+        21
+      ],
+      "description": "A fictional Power BI analyst contract vacancy.",
+      "requirements": [
+        "Experience with Power BI",
+        "Good Excel knowledge"
+      ],
+      "benefits": [
+        "Flexible schedule",
+        "Professional development"
+      ],
+      "postedAt": "2026-11-14",
+      "deadline": "2026-12-14",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "34",
+      "title": "Business Data Analyst",
+      "companyId": 15,
+      "categoryId": 6,
+      "location": "Baku",
+      "jobType": "Full-time",
+      "workMode": "On-site",
+      "experience": "Middle",
+      "salary": {
+        "min": 1300,
+        "max": 1900,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        20,
+        21,
+        22
+      ],
+      "description": "A fictional business data analyst position.",
+      "requirements": [
+        "Data analysis knowledge",
+        "Understanding of business metrics"
+      ],
+      "benefits": [
+        "Team collaboration",
+        "Learning opportunities"
+      ],
+      "postedAt": "2026-11-15",
+      "deadline": "2026-12-15",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "35",
+      "title": "Senior Data Analyst",
+      "companyId": 9,
+      "categoryId": 6,
+      "location": "Remote",
+      "jobType": "Full-time",
+      "workMode": "Remote",
+      "experience": "Senior",
+      "salary": {
+        "min": 2300,
+        "max": 3200,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        20,
+        21,
+        22
+      ],
+      "description": "A fictional senior data analyst vacancy.",
+      "requirements": [
+        "Advanced data analysis skills",
+        "Experience with BI tools"
+      ],
+      "benefits": [
+        "Remote work",
+        "Professional development"
+      ],
+      "postedAt": "2026-11-16",
+      "deadline": "2026-12-16",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "36",
+      "title": "Flutter Developer Intern",
+      "companyId": 8,
+      "categoryId": 7,
+      "location": "Baku",
+      "jobType": "Internship",
+      "workMode": "Hybrid",
+      "experience": "Intern",
+      "salary": {
+        "min": 0,
+        "max": 300,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        23
+      ],
+      "description": "A fictional Flutter developer internship.",
+      "requirements": [
+        "Basic programming knowledge",
+        "Interest in mobile development"
+      ],
+      "benefits": [
+        "Mentorship",
+        "Practical learning"
+      ],
+      "postedAt": "2026-11-17",
+      "deadline": "2026-12-17",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "37",
+      "title": "Junior Flutter Developer",
+      "companyId": 14,
+      "categoryId": 7,
+      "location": "Baku",
+      "jobType": "Full-time",
+      "workMode": "On-site",
+      "experience": "Junior",
+      "salary": {
+        "min": 700,
+        "max": 1100,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        23
+      ],
+      "description": "A fictional junior Flutter developer vacancy.",
+      "requirements": [
+        "Basic Dart and Flutter knowledge",
+        "Problem-solving skills"
+      ],
+      "benefits": [
+        "Mentorship",
+        "Team collaboration"
+      ],
+      "postedAt": "2026-11-18",
+      "deadline": "2026-12-18",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "38",
+      "title": "React Native Developer",
+      "companyId": 3,
+      "categoryId": 7,
+      "location": "Remote",
+      "jobType": "Full-time",
+      "workMode": "Remote",
+      "experience": "Middle",
+      "salary": {
+        "min": 1300,
+        "max": 1900,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        3,
+        24
+      ],
+      "description": "A fictional React Native developer position.",
+      "requirements": [
+        "JavaScript knowledge",
+        "Experience with React Native"
+      ],
+      "benefits": [
+        "Remote work",
+        "Flexible schedule"
+      ],
+      "postedAt": "2026-11-19",
+      "deadline": "2026-12-19",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "39",
+      "title": "Mobile App Developer",
+      "companyId": 15,
+      "categoryId": 7,
+      "location": "Baku",
+      "jobType": "Full-time",
+      "workMode": "Hybrid",
+      "experience": "Middle",
+      "salary": {
+        "min": 1400,
+        "max": 2100,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        23,
+        24
+      ],
+      "description": "A fictional mobile application developer vacancy.",
+      "requirements": [
+        "Knowledge of mobile development",
+        "Understanding of application architecture"
+      ],
+      "benefits": [
+        "Professional development",
+        "Flexible working hours"
+      ],
+      "postedAt": "2026-11-20",
+      "deadline": "2026-12-20",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "40",
+      "title": "Senior Mobile Engineer",
+      "companyId": 1,
+      "categoryId": 7,
+      "location": "Baku",
+      "jobType": "Full-time",
+      "workMode": "Remote",
+      "experience": "Senior",
+      "salary": {
+        "min": 2400,
+        "max": 3300,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        23,
+        24
+      ],
+      "description": "A fictional senior mobile engineering position.",
+      "requirements": [
+        "Advanced mobile development skills",
+        "Experience with application architecture"
+      ],
+      "benefits": [
+        "Remote work",
+        "Professional development"
+      ],
+      "postedAt": "2026-11-01",
+      "deadline": "2026-12-01",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "41",
+      "title": "DevOps Intern",
+      "companyId": 5,
+      "categoryId": 8,
+      "location": "Baku",
+      "jobType": "Internship",
+      "workMode": "Hybrid",
+      "experience": "Intern",
+      "salary": {
+        "min": 0,
+        "max": 300,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        25,
+        27
+      ],
+      "description": "A fictional DevOps internship for the JobFinder API demo.",
+      "requirements": [
+        "Basic Linux knowledge",
+        "Interest in cloud technologies"
+      ],
+      "benefits": [
+        "Mentorship",
+        "Practical learning"
+      ],
+      "postedAt": "2026-11-02",
+      "deadline": "2026-12-02",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "42",
+      "title": "Junior DevOps Engineer",
+      "companyId": 10,
+      "categoryId": 8,
+      "location": "Baku",
+      "jobType": "Full-time",
+      "workMode": "On-site",
+      "experience": "Junior",
+      "salary": {
+        "min": 800,
+        "max": 1200,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        25,
+        27
+      ],
+      "description": "A fictional junior DevOps engineer vacancy.",
+      "requirements": [
+        "Basic Linux knowledge",
+        "Understanding of deployment processes"
+      ],
+      "benefits": [
+        "Mentorship",
+        "Team collaboration"
+      ],
+      "postedAt": "2026-11-03",
+      "deadline": "2026-12-03",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "43",
+      "title": "Cloud Infrastructure Engineer",
+      "companyId": 14,
+      "categoryId": 8,
+      "location": "Remote",
+      "jobType": "Full-time",
+      "workMode": "Remote",
+      "experience": "Middle",
+      "salary": {
+        "min": 1600,
+        "max": 2300,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        25,
+        26,
+        27
+      ],
+      "description": "A fictional cloud infrastructure engineering vacancy.",
+      "requirements": [
+        "Knowledge of Docker",
+        "Understanding of cloud infrastructure"
+      ],
+      "benefits": [
+        "Remote work",
+        "Professional development"
+      ],
+      "postedAt": "2026-11-04",
+      "deadline": "2026-12-04",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "44",
+      "title": "Kubernetes Engineer",
+      "companyId": 9,
+      "categoryId": 8,
+      "location": "Baku",
+      "jobType": "Contract",
+      "workMode": "Hybrid",
+      "experience": "Senior",
+      "salary": {
+        "min": 2500,
+        "max": 3500,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        25,
+        26,
+        27
+      ],
+      "description": "A fictional Kubernetes engineering contract.",
+      "requirements": [
+        "Advanced Kubernetes knowledge",
+        "Linux administration experience"
+      ],
+      "benefits": [
+        "Flexible schedule",
+        "Professional development"
+      ],
+      "postedAt": "2026-11-05",
+      "deadline": "2026-12-05",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "45",
+      "title": "Linux System Administrator",
+      "companyId": 4,
+      "categoryId": 8,
+      "location": "Sumqayit",
+      "jobType": "Full-time",
+      "workMode": "On-site",
+      "experience": "Middle",
+      "salary": {
+        "min": 1000,
+        "max": 1500,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        27,
+        25
+      ],
+      "description": "A fictional Linux system administrator vacancy.",
+      "requirements": [
+        "Linux administration knowledge",
+        "Basic networking knowledge"
+      ],
+      "benefits": [
+        "Team collaboration",
+        "Learning opportunities"
+      ],
+      "postedAt": "2026-11-06",
+      "deadline": "2026-12-06",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "46",
+      "title": "Cybersecurity Intern",
+      "companyId": 7,
+      "categoryId": 9,
+      "location": "Baku",
+      "jobType": "Internship",
+      "workMode": "On-site",
+      "experience": "Intern",
+      "salary": {
+        "min": 0,
+        "max": 300,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        28,
+        29
+      ],
+      "description": "A fictional cybersecurity internship for learning and API testing.",
+      "requirements": [
+        "Basic networking knowledge",
+        "Interest in information security"
+      ],
+      "benefits": [
+        "Mentorship",
+        "Practical learning"
+      ],
+      "postedAt": "2026-11-07",
+      "deadline": "2026-12-07",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "47",
+      "title": "Junior Security Analyst",
+      "companyId": 7,
+      "categoryId": 9,
+      "location": "Baku",
+      "jobType": "Full-time",
+      "workMode": "Hybrid",
+      "experience": "Junior",
+      "salary": {
+        "min": 800,
+        "max": 1200,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        27,
+        28
+      ],
+      "description": "A fictional junior security analyst position.",
+      "requirements": [
+        "Basic security concepts",
+        "Knowledge of computer networks"
+      ],
+      "benefits": [
+        "Mentorship",
+        "Professional development"
+      ],
+      "postedAt": "2026-11-08",
+      "deadline": "2026-12-08",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "48",
+      "title": "Penetration Tester",
+      "companyId": 14,
+      "categoryId": 9,
+      "location": "Remote",
+      "jobType": "Contract",
+      "workMode": "Remote",
+      "experience": "Middle",
+      "salary": {
+        "min": 1700,
+        "max": 2500,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        28,
+        29,
+        30
+      ],
+      "description": "A fictional penetration testing contract vacancy.",
+      "requirements": [
+        "Understanding of network security",
+        "Knowledge of ethical hacking"
+      ],
+      "benefits": [
+        "Remote work",
+        "Flexible schedule"
+      ],
+      "postedAt": "2026-11-09",
+      "deadline": "2026-12-09",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "49",
+      "title": "Network Security Engineer",
+      "companyId": 5,
+      "categoryId": 9,
+      "location": "Baku",
+      "jobType": "Full-time",
+      "workMode": "On-site",
+      "experience": "Senior",
+      "salary": {
+        "min": 2200,
+        "max": 3100,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        27,
+        28,
+        30
+      ],
+      "description": "A fictional network security engineering vacancy.",
+      "requirements": [
+        "Advanced network security knowledge",
+        "Understanding of penetration testing"
+      ],
+      "benefits": [
+        "Professional development",
+        "Team collaboration"
+      ],
+      "postedAt": "2026-11-10",
+      "deadline": "2026-12-10",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    },
+    {
+      "id": "50",
+      "title": "Ethical Hacking Trainee",
+      "companyId": 7,
+      "categoryId": 9,
+      "location": "Remote",
+      "jobType": "Internship",
+      "workMode": "Remote",
+      "experience": "Intern",
+      "salary": {
+        "min": 0,
+        "max": 350,
+        "currency": "AZN"
+      },
+      "skillIds": [
+        28,
+        29,
+        30
+      ],
+      "description": "A fictional ethical hacking trainee vacancy for the demo dataset.",
+      "requirements": [
+        "Basic cybersecurity knowledge",
+        "Interest in ethical hacking"
+      ],
+      "benefits": [
+        "Mentorship",
+        "Learning opportunities"
+      ],
+      "postedAt": "2026-11-11",
+      "deadline": "2026-12-11",
+      "isActive": true,
+      "isDemo": true,
+      "applicationUrl": null
+    }
+  ],
+  "companies": [
+    {
+      "id": "1",
+      "name": "TechNova",
+      "slug": "technova",
+      "industry": "Software Development",
+      "location": "Baku, Azerbaijan",
+      "website": "https://technova.example.com",
+      "logo": "https://placehold.co/200x200",
+      "description": "A technology company focused on building modern digital solutions."
+    },
+    {
+      "id": "2",
+      "name": "CodeSphere",
+      "slug": "codesphere",
+      "industry": "IT Services",
+      "location": "Baku, Azerbaijan",
+      "website": "https://codesphere.example.com",
+      "logo": "https://placehold.co/200x200",
+      "description": "A software company creating scalable web and mobile applications."
+    },
+    {
+      "id": "3",
+      "name": "PixelCraft",
+      "slug": "pixelcraft",
+      "industry": "Design",
+      "location": "Baku, Azerbaijan",
+      "website": "https://pixelcraft.example.com",
+      "logo": "https://placehold.co/200x200",
+      "description": "A creative digital studio specializing in UI and UX design."
+    },
+    {
+      "id": "4",
+      "name": "DevBridge",
+      "slug": "devbridge",
+      "industry": "Software Development",
+      "location": "Remote",
+      "website": "https://devbridge.example.com",
+      "logo": "https://placehold.co/200x200",
+      "description": "An international development team building digital products."
+    },
+    {
+      "id": "5",
+      "name": "CloudPeak",
+      "slug": "cloudpeak",
+      "industry": "Cloud Computing",
+      "location": "Remote",
+      "website": "https://cloudpeak.example.com",
+      "logo": "https://placehold.co/200x200",
+      "description": "A technology company providing cloud infrastructure solutions."
+    },
+    {
+      "id": "6",
+      "name": "DataNest",
+      "slug": "datanest",
+      "industry": "Data Analytics",
+      "location": "Baku, Azerbaijan",
+      "website": "https://datanest.example.com",
+      "logo": "https://placehold.co/200x200",
+      "description": "A data-driven company helping businesses make better decisions."
+    },
+    {
+      "id": "7",
+      "name": "SecureWave",
+      "slug": "securewave",
+      "industry": "Cybersecurity",
+      "location": "Remote",
+      "website": "https://securewave.example.com",
+      "logo": "https://placehold.co/200x200",
+      "description": "A cybersecurity company focused on protecting digital systems."
+    },
+    {
+      "id": "8",
+      "name": "AppForge",
+      "slug": "appforge",
+      "industry": "Mobile Development",
+      "location": "Baku, Azerbaijan",
+      "website": "https://appforge.example.com",
+      "logo": "https://placehold.co/200x200",
+      "description": "A mobile development studio building applications for modern devices."
+    },
+    {
+      "id": "9",
+      "name": "WebCore",
+      "slug": "webcore",
+      "industry": "Web Development",
+      "location": "Baku, Azerbaijan",
+      "website": "https://webcore.example.com",
+      "logo": "https://placehold.co/200x200",
+      "description": "A web development company creating responsive digital experiences."
+    },
+    {
+      "id": "10",
+      "name": "NextLayer",
+      "slug": "nextlayer",
+      "industry": "IT Consulting",
+      "location": "Remote",
+      "website": "https://nextlayer.example.com",
+      "logo": "https://placehold.co/200x200",
+      "description": "A technology consultancy delivering modern software solutions."
+    },
+    {
+      "id": "11",
+      "name": "BrightLabs",
+      "slug": "brightlabs",
+      "industry": "Software Development",
+      "location": "Baku, Azerbaijan",
+      "website": "https://brightlabs.example.com",
+      "logo": "https://placehold.co/200x200",
+      "description": "An innovative software studio developing creative digital products."
+    },
+    {
+      "id": "12",
+      "name": "TestPilot",
+      "slug": "testpilot",
+      "industry": "Software Testing",
+      "location": "Remote",
+      "website": "https://testpilot.example.com",
+      "logo": "https://placehold.co/200x200",
+      "description": "A quality assurance company specializing in software testing."
+    },
+    {
+      "id": "13",
+      "name": "DigitalNest",
+      "slug": "digitalnest",
+      "industry": "Digital Solutions",
+      "location": "Baku, Azerbaijan",
+      "website": "https://digitalnest.example.com",
+      "logo": "https://placehold.co/200x200",
+      "description": "A digital agency creating technology solutions for businesses."
+    },
+    {
+      "id": "14",
+      "name": "DevOrbit",
+      "slug": "devorbit",
+      "industry": "Software Engineering",
+      "location": "Remote",
+      "website": "https://devorbit.example.com",
+      "logo": "https://placehold.co/200x200",
+      "description": "A distributed engineering team building scalable applications."
+    },
+    {
+      "id": "15",
+      "name": "FutureStack",
+      "slug": "futurestack",
+      "industry": "Technology",
+      "location": "Baku, Azerbaijan",
+      "website": "https://futurestack.example.com",
+      "logo": "https://placehold.co/200x200",
+      "description": "A technology startup developing next-generation digital platforms."
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "name": "Frontend",
+      "slug": "frontend",
+      "description": "Development of user interfaces and client-side web applications."
+    },
+    {
+      "id": "2",
+      "name": "Backend",
+      "slug": "backend",
+      "description": "Development of server-side applications, APIs and databases."
+    },
+    {
+      "id": "3",
+      "name": "Fullstack",
+      "slug": "fullstack",
+      "description": "Development of both frontend and backend applications."
+    },
+    {
+      "id": "4",
+      "name": "UI/UX",
+      "slug": "ui-ux",
+      "description": "Designing user interfaces and improving user experiences."
+    },
+    {
+      "id": "5",
+      "name": "QA",
+      "slug": "qa",
+      "description": "Testing software and ensuring application quality."
+    },
+    {
+      "id": "6",
+      "name": "Data Analyst",
+      "slug": "data-analyst",
+      "description": "Analyzing data and generating meaningful business insights."
+    },
+    {
+      "id": "7",
+      "name": "Mobile Developer",
+      "slug": "mobile-developer",
+      "description": "Development of applications for mobile devices."
+    },
+    {
+      "id": "8",
+      "name": "DevOps",
+      "slug": "devops",
+      "description": "Managing deployment, automation and infrastructure."
+    },
+    {
+      "id": "9",
+      "name": "Cybersecurity",
+      "slug": "cybersecurity",
+      "description": "Protecting systems, networks and applications from security threats."
+    }
+  ],
+  "skills": [
+    {
+      "id": "1",
+      "name": "HTML",
+      "slug": "html",
+      "categoryId": 1
+    },
+    {
+      "id": "2",
+      "name": "CSS",
+      "slug": "css",
+      "categoryId": 1
+    },
+    {
+      "id": "3",
+      "name": "JavaScript",
+      "slug": "javascript",
+      "categoryId": 1
+    },
+    {
+      "id": "4",
+      "name": "React",
+      "slug": "react",
+      "categoryId": 1
+    },
+    {
+      "id": "5",
+      "name": "TypeScript",
+      "slug": "typescript",
+      "categoryId": 1
+    },
+    {
+      "id": "6",
+      "name": "Vue.js",
+      "slug": "vue-js",
+      "categoryId": 1
+    },
+    {
+      "id": "7",
+      "name": "Node.js",
+      "slug": "node-js",
+      "categoryId": 2
+    },
+    {
+      "id": "8",
+      "name": "Express.js",
+      "slug": "express-js",
+      "categoryId": 2
+    },
+    {
+      "id": "9",
+      "name": "Python",
+      "slug": "python",
+      "categoryId": 2
+    },
+    {
+      "id": "10",
+      "name": "Java",
+      "slug": "java",
+      "categoryId": 2
+    },
+    {
+      "id": "11",
+      "name": "SQL",
+      "slug": "sql",
+      "categoryId": 2
+    },
+    {
+      "id": "12",
+      "name": "Next.js",
+      "slug": "next-js",
+      "categoryId": 3
+    },
+    {
+      "id": "13",
+      "name": "MongoDB",
+      "slug": "mongodb",
+      "categoryId": 3
+    },
+    {
+      "id": "14",
+      "name": "Figma",
+      "slug": "figma",
+      "categoryId": 4
+    },
+    {
+      "id": "15",
+      "name": "Adobe XD",
+      "slug": "adobe-xd",
+      "categoryId": 4
+    },
+    {
+      "id": "16",
+      "name": "Wireframing",
+      "slug": "wireframing",
+      "categoryId": 4
+    },
+    {
+      "id": "17",
+      "name": "Manual Testing",
+      "slug": "manual-testing",
+      "categoryId": 5
+    },
+    {
+      "id": "18",
+      "name": "Selenium",
+      "slug": "selenium",
+      "categoryId": 5
+    },
+    {
+      "id": "19",
+      "name": "Cypress",
+      "slug": "cypress",
+      "categoryId": 5
+    },
+    {
+      "id": "20",
+      "name": "Excel",
+      "slug": "excel",
+      "categoryId": 6
+    },
+    {
+      "id": "21",
+      "name": "Power BI",
+      "slug": "power-bi",
+      "categoryId": 6
+    },
+    {
+      "id": "22",
+      "name": "Pandas",
+      "slug": "pandas",
+      "categoryId": 6
+    },
+    {
+      "id": "23",
+      "name": "Flutter",
+      "slug": "flutter",
+      "categoryId": 7
+    },
+    {
+      "id": "24",
+      "name": "React Native",
+      "slug": "react-native",
+      "categoryId": 7
+    },
+    {
+      "id": "25",
+      "name": "Docker",
+      "slug": "docker",
+      "categoryId": 8
+    },
+    {
+      "id": "26",
+      "name": "Kubernetes",
+      "slug": "kubernetes",
+      "categoryId": 8
+    },
+    {
+      "id": "27",
+      "name": "Linux",
+      "slug": "linux",
+      "categoryId": 8
+    },
+    {
+      "id": "28",
+      "name": "Network Security",
+      "slug": "network-security",
+      "categoryId": 9
+    },
+    {
+      "id": "29",
+      "name": "Ethical Hacking",
+      "slug": "ethical-hacking",
+      "categoryId": 9
+    },
+    {
+      "id": "30",
+      "name": "Penetration Testing",
+      "slug": "penetration-testing",
+      "categoryId": 9
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
