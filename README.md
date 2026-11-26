@@ -49,6 +49,18 @@ It provides developers with structured data and endpoints to practice API integr
 | Categories | `/categories` | Get all job categories |
 | Skills | `/skills` | Get all skills |
 
+
+## Live Demo
+
+**Live API:** https://jobfinder-api-lxtg.onrender.com/
+
+### Live Endpoints
+
+- [Jobs](https://jobfinder-api-lxtg.onrender.com/jobs)
+- [Companies](https://jobfinder-api-lxtg.onrender.com/companies)
+- [Categories](https://jobfinder-api-lxtg.onrender.com/categories)
+- [Skills](https://jobfinder-api-lxtg.onrender.com/skills)
+
 ### Example Requests
 
 ```http
