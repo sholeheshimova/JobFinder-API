@@ -78,7 +78,7 @@ See [API Documentation](docs/API_DOCUMENTATION.md).
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone  https://github.com/sholeheshimova/JobFinder-API.git
 ```
 
 ### 2. Navigate to the project folder
