@@ -4,7 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-      "dev": "json-server db/db.json"
+    "dev": "json-server db/db.json",
+    "start": "json-server db/db.json --host 0.0.0.0 --port $PORT"
   },
   "keywords": [],
   "author": "",
